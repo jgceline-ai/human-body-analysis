@@ -107,6 +107,4 @@ human-body-analysis/
 - 正面站立的照片分析效果最佳
 - 背景尽量简洁，避免遮挡
 
-## License
 
-MIT License
